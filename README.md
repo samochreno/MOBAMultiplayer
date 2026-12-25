@@ -26,6 +26,8 @@ To try it on one computer, start the game twice. Choose **Host game** in the fir
 
 ## Videos
 
+GitHub can't play larger videos in the browser. Open one and choose **View raw** to download it.
+
 | Video | Length | What it shows |
 |---|---|---|
 | [Gameplay](docs/videos/03-multiplayer-gameplay.mp4) | 0:57 | Hosting, joining, and one move seen by both players |
